@@ -1,5 +1,12 @@
 # SVG Symbolen Bibliotheek
 
+Gestandaardiseerde 64x64 SVG-symbolen voor gebruik in GeoServer en GIS-applicaties.
+
+**Legenda varianten:**
+* **_a**: Figuur met wit kader
+* **_b**: Figuur met kader, symbool transparant
+* **_c**: Volledig transparant (geen kader)
+
 ## Inhoudsopgave
 * [Bereikbaarheid](#bereikbaarheid) (6)
 * [Constructie en dakbedekking](#constructie-en-dakbedekking) (1)
@@ -16,7 +23,7 @@
 
 ## Bereikbaarheid
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **bbh001**<br>DMO | <img src="svg/bbh001_a.svg" width="64" height="64"><br>`bbh001_a.svg` | <img src="svg/bbh001_b.svg" width="64" height="64"><br>`bbh001_b.svg` | <img src="svg/bbh001_c.svg" width="64" height="64"><br>`bbh001_c.svg` |
 | **bbh002**<br>Slagboom | <img src="svg/bbh002_a.svg" width="64" height="64"><br>`bbh002_a.svg` | <img src="svg/bbh002_b.svg" width="64" height="64"><br>`bbh002_b.svg` | <img src="svg/bbh002_c.svg" width="64" height="64"><br>`bbh002_c.svg` |
@@ -27,13 +34,13 @@
 
 ## Constructie en dakbedekking
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **cdb001**<br>Rietenkap | <img src="svg/cdb001_a.svg" width="64" height="64"><br>`cdb001_a.svg` | <img src="svg/cdb001_b.svg" width="64" height="64"><br>`cdb001_b.svg` | <img src="svg/cdb001_c.svg" width="64" height="64"><br>`cdb001_c.svg` |
 
 ## Dreiging
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **drg001**<br>Aanrijding | <img src="svg/drg001_a.svg" width="64" height="64"><br>`drg001_a.svg` | <img src="svg/drg001_b.svg" width="64" height="64"><br>`drg001_b.svg` | <img src="svg/drg001_c.svg" width="64" height="64"><br>`drg001_c.svg` |
 | **drg002**<br>Accus en klein chemisch materiaal | <img src="svg/drg002_a.svg" width="64" height="64"><br>`drg002_a.svg` | <img src="svg/drg002_b.svg" width="64" height="64"><br>`drg002_b.svg` | <img src="svg/drg002_c.svg" width="64" height="64"><br>`drg002_c.svg` |
@@ -99,13 +106,13 @@
 
 ## Gevaarlijke stof
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **gev001**<br>ADR Kemler -bord | <img src="svg/gev001_a.svg" width="64" height="64"><br>`gev001_a.svg` | <img src="svg/gev001_b.svg" width="64" height="64"><br>`gev001_b.svg` | <img src="svg/gev001_c.svg" width="64" height="64"><br>`gev001_c.svg` |
 
 ## Opstelplaats
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **osp001**<br>Autoladder | <img src="svg/osp001_a.svg" width="64" height="64"><br>`osp001_a.svg` | <img src="svg/osp001_b.svg" width="64" height="64"><br>`osp001_b.svg` | <img src="svg/osp001_c.svg" width="64" height="64"><br>`osp001_c.svg` |
 | **osp002**<br>Boot te water laat plaats | <img src="svg/osp002_a.svg" width="64" height="64"><br>`osp002_a.svg` | <img src="svg/osp002_b.svg" width="64" height="64"><br>`osp002_b.svg` | <img src="svg/osp002_c.svg" width="64" height="64"><br>`osp002_c.svg` |
@@ -121,7 +128,7 @@
 
 ## Point of interest
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **poi001**<br>Afsluitpaal of poller | <img src="svg/poi001_a.svg" width="64" height="64"><br>`poi001_a.svg` | <img src="svg/poi001_b.svg" width="64" height="64"><br>`poi001_b.svg` | <img src="svg/poi001_c.svg" width="64" height="64"><br>`poi001_c.svg` |
 | **poi002**<br>ANWB Paddenstoel | <img src="svg/poi002_a.svg" width="64" height="64"><br>`poi002_a.svg` | <img src="svg/poi002_b.svg" width="64" height="64"><br>`poi002_b.svg` | <img src="svg/poi002_c.svg" width="64" height="64"><br>`poi002_c.svg` |
@@ -177,7 +184,7 @@
 
 ## Terrein
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **ter001**<br>Evenement A | <img src="svg/ter001_a.svg" width="64" height="64"><br>`ter001_a.svg` | <img src="svg/ter001_b.svg" width="64" height="64"><br>`ter001_b.svg` | <img src="svg/ter001_c.svg" width="64" height="64"><br>`ter001_c.svg` |
 | **ter002**<br>Evenement B | <img src="svg/ter002_a.svg" width="64" height="64"><br>`ter002_a.svg` | <img src="svg/ter002_b.svg" width="64" height="64"><br>`ter002_b.svg` | <img src="svg/ter002_c.svg" width="64" height="64"><br>`ter002_c.svg` |
@@ -189,7 +196,7 @@
 
 ## Toegang
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **tgn001**<br>Brandweeringang | <img src="svg/tgn001_a.svg" width="64" height="64"><br>`tgn001_a.svg` | <img src="svg/tgn001_b.svg" width="64" height="64"><br>`tgn001_b.svg` | <img src="svg/tgn001_c.svg" width="64" height="64"><br>`tgn001_c.svg` |
 | **tgn002**<br>Brandweerlift | <img src="svg/tgn002_a.svg" width="64" height="64"><br>`tgn002_a.svg` | <img src="svg/tgn002_b.svg" width="64" height="64"><br>`tgn002_b.svg` | <img src="svg/tgn002_c.svg" width="64" height="64"><br>`tgn002_c.svg` |
@@ -212,7 +219,7 @@
 
 ## Veiligheidsvoorzieningen
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **vvz001**<br>Activering blussysteem | <img src="svg/vvz001_a.svg" width="64" height="64"><br>`vvz001_a.svg` | <img src="svg/vvz001_b.svg" width="64" height="64"><br>`vvz001_b.svg` | <img src="svg/vvz001_c.svg" width="64" height="64"><br>`vvz001_c.svg` |
 | **vvz002**<br>AED | <img src="svg/vvz002_a.svg" width="64" height="64"><br>`vvz002_a.svg` | <img src="svg/vvz002_b.svg" width="64" height="64"><br>`vvz002_b.svg` | <img src="svg/vvz002_c.svg" width="64" height="64"><br>`vvz002_c.svg` |
@@ -274,7 +281,7 @@
 
 ## Waterwinning
 
-| Code & Naam | Variant A | Variant B | Variant C |
+| Code & Naam | Variant A (_a) | Variant B (_b) | Variant C (_c) |
 | :--- | :---: | :---: | :---: |
 | **wwn001**<br>Bluswaterriool | <img src="svg/wwn001_a.svg" width="64" height="64"><br>`wwn001_a.svg` | <img src="svg/wwn001_b.svg" width="64" height="64"><br>`wwn001_b.svg` | <img src="svg/wwn001_c.svg" width="64" height="64"><br>`wwn001_c.svg` |
 | **wwn002**<br>Bovengrondse brandkraan | <img src="svg/wwn002_a.svg" width="64" height="64"><br>`wwn002_a.svg` | <img src="svg/wwn002_b.svg" width="64" height="64"><br>`wwn002_b.svg` | <img src="svg/wwn002_c.svg" width="64" height="64"><br>`wwn002_c.svg` |
