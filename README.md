@@ -1,6 +1,6 @@
-# SVG Symbolen Bibliotheek
+# IMROI SVG Symbolen Bibliotheek 
 
-Gestandaardiseerde 64x64 SVG-symbolen voor gebruik in GeoServer en GIS-applicaties.
+Gestandaardiseerde 64x64 pixel SVG-symbolen voor gebruik in GeoServer en GIS-applicaties (QGis).
 
 **Legenda varianten:**
 * **_a**: Figuur met wit kader
